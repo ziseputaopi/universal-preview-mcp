@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "preview": {
+      "command": "node",
+      "args": [
+        "${PLUGIN_ROOT}/dist/server.mjs",
+        "--cache-dir=${PLUGIN_DATA}"
+      ]
+    }
+  }
+}

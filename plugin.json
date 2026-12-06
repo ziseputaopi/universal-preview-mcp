@@ -1,0 +1,25 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "universal-preview",
+  "displayName": "Universal File Preview",
+  "version": "1.0.0",
+  "description": "Multi-tab file previewer for PDFs, Office/WPS documents, spreadsheets, HTML, SVG, EPUB, ZIP, media, and fonts in Antigravity.",
+  "logo": "assets/logo.svg",
+  "author": {
+    "name": "ziseputaopi",
+    "url": "https://github.com/ziseputaopi/universal-preview-mcp"
+  },
+  "license": "MIT",
+  "keywords": [
+    "preview",
+    "pdf",
+    "libreoffice",
+    "office",
+    "multi-tab"
+  ],
+  "suggestedPrompts": [
+    "Open Universal File Preview in the side panel to browse workspace files",
+    "Preview a local PPTX or DOCX presentation with high-fidelity layout",
+    "Inspect an Excel workbook and switch between interactive sheets and print layout"
+  ]
+}

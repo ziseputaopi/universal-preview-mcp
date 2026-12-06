@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Universal File Preview</title>
+  <style>/*__INLINE_CSS__*/</style>
+</head>
+<body>
+  <div class="app-shell">
+    <div class="tabbar" id="tabBar">
+      <div class="tabbar-spacer"></div>
+      <div class="tabbar-actions">
+        <button class="btn" id="btnToggleExplorer" title="展开/收起本地目录与路径栏">📂 目录浏览</button>
+      </div>
+    </div>
+
+    <div class="toolbar" id="mainToolbar">
+      <div class="toolbar-group" id="fileInfoGroup">
+        <span id="fileMetaText" style="color:var(--up-ink-2);font-size:12px">未选择文件 · 点击聊天文件链接或从左侧目录打开</span>
+      </div>
+      <div class="toolbar-group" id="modeControls"></div>
+      <div class="toolbar-group" id="actionControls">
+        <button class="btn btn-primary" id="btnOpenNativeUp" title="使用本机 WPS / Office / 默认程序打开" style="display:none">🚀 WPS/本地打开</button>
+        <button class="btn" id="btnRevealUp" title="在 Windows 资源管理器中打开并选中该文件" style="display:none">📁 文件夹</button>
+        <button class="btn" id="btnDetachTab" title="在右侧单独打开原生文件标签页" style="display:none">↗ 独立标签页</button>
+      </div>
+    </div>
+
+    <div class="workspace-body">
+      <aside class="explorer-pane hidden" id="explorerPane">
+        <div class="explorer-header">
+          <div style="display:flex;gap:4px">
+            <input class="input-sm" id="pathBarInput" placeholder="输入文件或目录绝对路径，回车打开" style="flex:1;min-width:0" />
+            <button class="btn btn-primary" id="btnGoPath">打开</button>
+          </div>
+          <div style="display:flex;gap:4px;flex-wrap:wrap" id="driveChips"></div>
+          <div style="display:flex;align-items:center;gap:4px">
+            <button class="btn" id="btnUpDir" title="返回上级目录">⬆ 上级</button>
+            <span id="curDirLabel" style="font-size:11px;color:var(--up-ink-muted);overflow:hidden;text-overflow:ellipsis;white-space:nowrap;flex:1"></span>
+          </div>
+        </div>
+        <div class="explorer-list" id="explorerList"></div>
+      </aside>
+
+      <main class="viewport" id="viewport">
+        <div class="center-state">
+          <div style="font-size:15px;font-weight:600;color:var(--up-ink)">Universal File Preview</div>
+          <div>支持 PDF、PPTX/DOCX/XLSX/WPS、HTML/SVG、EPUB/ZIP、音视频与字体多标签常驻预览</div>
+        </div>
+      </main>
+    </div>
+  </div>
+  <div class="toast" id="toast"></div>
+  <script type="module">/*__INLINE_JS__*/</script>
+</body>
+</html>
